@@ -1,0 +1,518 @@
+{
+  "appointments": [
+    {
+      "id": 1,
+      "patientName": "Black, Marvin",
+      "patientImage": "https://randomuser.me/api/portraits/men/32.jpg",
+      "doctorName": "Dr. Ben Friedrich",
+      "date": "2025-05-05",
+      "disease": "Hypertension",
+      "statusColor": "text-green-600",
+      "actions": { "edit": true, "delete": true }
+    },
+    {
+      "id": 2,
+      "patientName": "Nguyen, Shane",
+      "patientImage": "https://randomuser.me/api/portraits/men/45.jpg",
+      "doctorName": "Dr. Stefan Meier",
+      "date": "2025-05-05",
+      "disease": "Angina",
+      "statusColor": "text-orange-500",
+      "actions": { "edit": true, "delete": true }
+    },
+    {
+      "id": 3,
+      "patientName": "Miles, Esther",
+      "patientImage": "https://randomuser.me/api/portraits/women/64.jpg",
+      "doctorName": "Dr. Julia Kaiser",
+      "date": "2025-05-05",
+      "disease": "CVD",
+      "statusColor": "text-purple-500",
+      "actions": { "edit": true, "delete": true }
+    },
+    {
+      "id": 4,
+      "patientName": "Miles, Esther",
+      "patientImage": "https://randomuser.me/api/portraits/women/64.jpg",
+      "doctorName": "Dr. Jürgen Krause",
+      "date": "2025-05-05",
+      "disease": "Heart Failure",
+      "statusColor": "text-red-500",
+      "actions": { "edit": true, "delete": true }
+    },
+    {
+      "id": 5,
+      "patientName": "Cooper, Kristin",
+      "patientImage": "https://randomuser.me/api/portraits/women/40.jpg",
+      "doctorName": "Dr. Gisela von Schröder",
+      "date": "2025-05-05",
+      "disease": "Cholesterol",
+      "statusColor": "text-yellow-500",
+      "actions": { "edit": true, "delete": true }
+    },
+    {
+      "id": 6,
+      "patientName": "Black, Marvin",
+      "patientImage": "https://randomuser.me/api/portraits/men/32.jpg",
+      "doctorName": "Dr. Ernst Young",
+      "date": "2025-05-05",
+      "disease": "Depression",
+      "statusColor": "text-pink-600",
+      "actions": { "edit": true, "delete": true }
+    },
+    {
+      "id": 7,
+      "patientName": "Henry, Arthur",
+      "patientImage": "https://randomuser.me/api/portraits/men/41.jpg",
+      "doctorName": "Dr. Jonas Huber",
+      "date": "2025-05-05",
+      "disease": "Heart Failure",
+      "statusColor": "text-blue-600",
+      "actions": { "edit": true, "delete": true }
+    },
+    {
+      "id": 8,
+      "patientName": "Flores, Juanita",
+      "patientImage": "https://randomuser.me/api/portraits/women/50.jpg",
+      "doctorName": "Dr. Gisela von Schröder",
+      "date": "2025-05-05",
+      "disease": "Diabetes",
+      "statusColor": "text-red-400",
+      "actions": { "edit": true, "delete": true }
+    }
+  ],
+
+  "doctors": [
+    {
+      "id": 1,
+      "name": "Dr. Ben Friedrich",
+      "status": "Available",
+      "statusColor": "bg-green-100 text-green-600",
+      "image": "https://randomuser.me/api/portraits/men/10.jpg"
+    },
+    {
+      "id": 2,
+      "name": "Dr. Stefan Meier",
+      "status": "Absent",
+      "statusColor": "bg-orange-100 text-orange-600",
+      "image": "https://randomuser.me/api/portraits/men/20.jpg"
+    },
+    {
+      "id": 3,
+      "name": "Dr. Julia Kaiser",
+      "status": "Available",
+      "statusColor": "bg-green-100 text-green-600",
+      "image": "https://randomuser.me/api/portraits/women/15.jpg"
+    },
+    {
+      "id": 4,
+      "name": "Dr. Jürgen Krause",
+      "status": "Absent",
+      "statusColor": "bg-orange-100 text-orange-600",
+      "image": "https://randomuser.me/api/portraits/men/25.jpg"
+    },
+    {
+      "id": 5,
+      "name": "Dr. Gisela von Schröder",
+      "status": "Available",
+      "statusColor": "bg-green-100 text-green-600",
+      "image": "https://randomuser.me/api/portraits/women/22.jpg"
+    },
+    {
+      "id": 6,
+      "name": "Dr. Ernst Young",
+      "status": "Available",
+      "statusColor": "bg-green-100 text-green-600",
+      "image": "https://randomuser.me/api/portraits/men/18.jpg"
+    },
+    {
+      "id": 7,
+      "name": "Dr. Jonas Huber",
+      "status": "Absent",
+      "statusColor": "bg-orange-100 text-orange-600",
+      "image": "https://randomuser.me/api/portraits/men/24.jpg"
+    }
+  ],
+
+  "operations": [
+    {
+      "id": 1,
+      "patientName": "Cooper, Kristin",
+      "patientImage": "https://randomuser.me/api/portraits/women/40.jpg",
+      "doctorsTeam": [
+        "https://randomuser.me/api/portraits/men/11.jpg",
+        "https://randomuser.me/api/portraits/men/12.jpg",
+        "https://randomuser.me/api/portraits/women/13.jpg"
+      ],
+      "dateOfOperation": "2025-05-05",
+      "duration": "2 hours",
+      "anesthesiaType": "General",
+      "reportDate": "2025-05-04",
+      "disease": "Hypertension"
+    },
+    {
+      "id": 2,
+      "patientName": "Cooper, Kristin",
+      "patientImage": "https://randomuser.me/api/portraits/women/40.jpg",
+      "doctorsTeam": [
+        "https://randomuser.me/api/portraits/men/15.jpg",
+        "https://randomuser.me/api/portraits/men/16.jpg"
+      ],
+      "dateOfOperation": "2025-05-05",
+      "duration": "3 hours",
+      "anesthesiaType": "General",
+      "reportDate": "2025-08-04",
+      "disease": "Angina"
+    },
+    {
+      "id": 3,
+      "patientName": "Cooper, Kristin",
+      "patientImage": "https://randomuser.me/api/portraits/women/40.jpg",
+      "doctorsTeam": [
+        "https://randomuser.me/api/portraits/men/18.jpg",
+        "https://randomuser.me/api/portraits/men/19.jpg",
+        "https://randomuser.me/api/portraits/women/20.jpg"
+      ],
+      "dateOfOperation": "2025-05-05",
+      "duration": "1 hour",
+      "anesthesiaType": "General",
+      "reportDate": "2025-06-16",
+      "disease": "CVD"
+    },
+    {
+      "id": 4,
+      "patientName": "Cooper, Kristin",
+      "patientImage": "https://randomuser.me/api/portraits/women/40.jpg",
+      "doctorsTeam": [
+        "https://randomuser.me/api/portraits/men/21.jpg",
+        "https://randomuser.me/api/portraits/men/22.jpg"
+      ],
+      "dateOfOperation": "2025-05-05",
+      "duration": "3 hours",
+      "anesthesiaType": "Local",
+      "reportDate": "2025-07-20",
+      "disease": "Heart Failure"
+    },
+    {
+      "id": 5,
+      "patientName": "Cooper, Kristin",
+      "patientImage": "https://randomuser.me/api/portraits/women/40.jpg",
+      "doctorsTeam": [
+        "https://randomuser.me/api/portraits/men/23.jpg",
+        "https://randomuser.me/api/portraits/men/24.jpg"
+      ],
+      "dateOfOperation": "2025-05-05",
+      "duration": "3 hours",
+      "anesthesiaType": "General",
+      "reportDate": "2025-08-25",
+      "disease": "Cholesterol"
+    },
+    {
+      "id": 6,
+      "patientName": "Black, Marvin",
+      "patientImage": "https://randomuser.me/api/portraits/men/32.jpg",
+      "doctorsTeam": [
+        "https://randomuser.me/api/portraits/men/26.jpg",
+        "https://randomuser.me/api/portraits/men/27.jpg"
+      ],
+      "dateOfOperation": "2025-05-05",
+      "duration": "3 hours",
+      "anesthesiaType": "Local",
+      "reportDate": "2025-09-30",
+      "disease": "Depression"
+    },
+    {
+      "id": 7,
+      "patientName": "Henry, Arthur",
+      "patientImage": "https://randomuser.me/api/portraits/men/41.jpg",
+      "doctorsTeam": [
+        "https://randomuser.me/api/portraits/men/28.jpg",
+        "https://randomuser.me/api/portraits/men/29.jpg",
+        "https://randomuser.me/api/portraits/men/30.jpg"
+      ],
+      "dateOfOperation": "2025-05-05",
+      "duration": "2 hours",
+      "anesthesiaType": "General",
+      "reportDate": "2025-05-03",
+      "disease": "Heart Failure"
+    },
+    {
+      "id": 8,
+      "patientName": "Henry, Arthur",
+      "patientImage": "https://randomuser.me/api/portraits/men/41.jpg",
+      "doctorsTeam": [
+        "https://randomuser.me/api/portraits/men/31.jpg",
+        "https://randomuser.me/api/portraits/men/32.jpg"
+      ],
+      "dateOfOperation": "2025-05-05",
+      "duration": "2.5 hours",
+      "anesthesiaType": "Local",
+      "reportDate": "2025-07-07",
+      "disease": "Diabetes"
+    }
+  ],
+
+  "allDoctors": [
+    {
+      "id": 1,
+      "name": "Dr. Sarah Johnson",
+      "image": "https://randomuser.me/api/portraits/women/44.jpg",
+      "department": "Cardiology",
+      "availability": "Available",
+      "email": "sarah.johnson@hospital.com",
+      "degree": "MBBS, MD (Cardiology)",
+      "experience": "10 Years",
+      "consultationFee": 150,
+      "action": "Edit / Delete"
+    },
+    {
+      "id": 2,
+      "name": "Dr. James Wilson",
+      "image": "https://randomuser.me/api/portraits/men/47.jpg",
+      "department": "Neurology",
+      "availability": "Available",
+      "email": "james.wilson@hospital.com",
+      "degree": "MBBS, DM (Neurology)",
+      "experience": "12 Years",
+      "consultationFee": 200,
+      "action": "Edit / Delete"
+    },
+    {
+      "id": 3,
+      "name": "Dr. Emily Carter",
+      "image": "https://randomuser.me/api/portraits/women/68.jpg",
+      "department": "Pediatrics",
+      "availability": "Not Available",
+      "email": "emily.carter@hospital.com",
+      "degree": "MBBS, MD (Pediatrics)",
+      "experience": "8 Years",
+      "consultationFee": 120,
+      "action": "Edit / Delete"
+    },
+    {
+      "id": 4,
+      "name": "Dr. Michael Brown",
+      "image": "https://randomuser.me/api/portraits/men/32.jpg",
+      "department": "Orthopedics",
+      "availability": "Available",
+      "email": "michael.brown@hospital.com",
+      "degree": "MBBS, MS (Orthopedics)",
+      "experience": "9 Years",
+      "consultationFee": 180,
+      "action": "Edit / Delete"
+    },
+    {
+      "id": 5,
+      "name": "Dr. Olivia Davis",
+      "image": "https://randomuser.me/api/portraits/women/33.jpg",
+      "department": "Dermatology",
+      "availability": "Available",
+      "email": "olivia.davis@hospital.com",
+      "degree": "MBBS, MD (Dermatology)",
+      "experience": "6 Years",
+      "consultationFee": 130,
+      "action": "Edit / Delete"
+    }
+  ],
+  
+  "roomAllotment": [
+    {
+      "id": 1,
+      "roomNo": "101A",
+      "patientName": "Marvin Black",
+      "patientImage": "https://randomuser.me/api/portraits/men/32.jpg",
+      "roomType": "Deluxe",
+      "admissionDate": "2025-05-05",
+      "gender": "Male",
+      "mobile": "+92 300 4567890",
+      "doctorAssigned": "Dr. Ben Friedrich",
+      "amountCharged": "$1200"
+    },
+    {
+      "id": 2,
+      "roomNo": "202B",
+      "patientName": "Shane Nguyen",
+      "patientImage": "https://randomuser.me/api/portraits/men/45.jpg",
+      "roomType": "General",
+      "admissionDate": "2025-06-10",
+      "gender": "Male",
+      "mobile": "+92 300 1122334",
+      "doctorAssigned": "Dr. Stefan Meier",
+      "amountCharged": "$800"
+    },
+    {
+      "id": 3,
+      "roomNo": "303C",
+      "patientName": "Esther Miles",
+      "patientImage": "https://randomuser.me/api/portraits/women/64.jpg",
+      "roomType": "Private",
+      "admissionDate": "2025-07-15",
+      "gender": "Female",
+      "mobile": "+92 333 2244556",
+      "doctorAssigned": "Dr. Julia Kaiser",
+      "amountCharged": "$1000"
+    },
+    {
+      "id": 4,
+      "roomNo": "404D",
+      "patientName": "Kristin Cooper",
+      "patientImage": "https://randomuser.me/api/portraits/women/40.jpg",
+      "roomType": "Deluxe",
+      "admissionDate": "2025-08-01",
+      "gender": "Female",
+      "mobile": "+92 301 3344556",
+      "doctorAssigned": "Dr. Gisela von Schröder",
+      "amountCharged": "$1500"
+    },
+    {
+      "id": 5,
+      "roomNo": "505E",
+      "patientName": "Arthur Henry",
+      "patientImage": "https://randomuser.me/api/portraits/men/41.jpg",
+      "roomType": "ICU",
+      "admissionDate": "2025-09-12",
+      "gender": "Male",
+      "mobile": "+92 345 5566778",
+      "doctorAssigned": "Dr. Jonas Huber",
+      "amountCharged": "$2200"
+    },
+    {
+      "id": 6,
+      "roomNo": "606F",
+      "patientName": "Juanita Flores",
+      "patientImage": "https://randomuser.me/api/portraits/women/50.jpg",
+      "roomType": "General",
+      "admissionDate": "2025-09-25",
+      "gender": "Female",
+      "mobile": "+92 322 7788990",
+      "doctorAssigned": "Dr. Ernst Young",
+      "amountCharged": "$950"
+    }
+  ] , 
+  
+  "bloodStock": [
+    {
+      "id": 1,
+      "bloodProductId": "BP-101",
+      "patientName": "Ahmed Raza",
+      "componentType": "Whole Blood",
+      "quantityInStock": "12 units",
+      "expiryDate": "2025-12-10",
+      "storageLocation": "Refrigerator A1",
+      "amountCharged": 3500
+    },
+    {
+      "id": 2,
+      "bloodProductId": "BP-102",
+      "patientName": "Sana Malik",
+      "componentType": "Plasma",
+      "quantityInStock": "8 units",
+      "expiryDate": "2025-11-18",
+      "storageLocation": "Freezer B2",
+      "amountCharged": 2800
+    },
+    {
+      "id": 3,
+      "bloodProductId": "BP-103",
+      "patientName": "Bilal Khan",
+      "componentType": "Platelets",
+      "quantityInStock": "5 units",
+      "expiryDate": "2025-10-30",
+      "storageLocation": "Refrigerator C3",
+      "amountCharged": 4000
+    },
+    {
+      "id": 4,
+      "bloodProductId": "BP-104",
+      "patientName": "Maria Zafar",
+      "componentType": "Cryoprecipitate",
+      "quantityInStock": "10 units",
+      "expiryDate": "2026-01-15",
+      "storageLocation": "Freezer D4",
+      "amountCharged": 3000
+    },
+    {
+      "id": 5,
+      "bloodProductId": "BP-105",
+      "patientName": "Usman Ali",
+      "componentType": "Red Blood Cells",
+      "quantityInStock": "6 units",
+      "expiryDate": "2025-11-25",
+      "storageLocation": "Refrigerator E5",
+      "amountCharged": 3200
+    }
+  ] , 
+
+  "departmentList": [
+  {
+    "id": 1,
+    "departmentList": "Cardiology",
+    "departmentName": "Heart and Vascular Care",
+    "description": "Deals with disorders of the heart and blood vessels.",
+    "date": "2025-06-10",
+    "departmentHead": "Dr. Ben Friedrich",
+    "status": "Active"
+  },
+  {
+    "id": 2,
+    "departmentList": "Neurology",
+    "departmentName": "Brain and Nervous System",
+    "description": "Focuses on diagnosing and treating neurological disorders.",
+    "date": "2025-07-15",
+    "departmentHead": "Dr. Julia Kaiser",
+    "status": "Inactive"
+  },
+  {
+    "id": 3,
+    "departmentList": "Orthopedics",
+    "departmentName": "Bone and Joint Care",
+    "description": "Provides treatment for musculoskeletal issues.",
+    "date": "2025-08-02",
+    "departmentHead": "Dr. Jonas Huber",
+    "status": "Active"
+  },
+  {
+    "id": 4,
+    "departmentList": "Pediatrics",
+    "departmentName": "Child Health",
+    "description": "Offers medical care for infants, children, and adolescents.",
+    "date": "2025-09-01",
+    "departmentHead": "Dr. Gisela von Schröder",
+    "status": "Active"
+  },
+  {
+    "id": 5,
+    "departmentList": "Dermatology",
+    "departmentName": "Skin and Hair Care",
+    "description": "Focuses on conditions of the skin, hair, and nails.",
+    "date": "2025-07-28",
+    "departmentHead": "Dr. Ernst Young",
+    "status": "Inactive"
+  },
+  {
+    "id": 6,
+    "departmentList": "Radiology",
+    "departmentName": "Imaging and Diagnostics",
+    "description": "Provides diagnostic imaging services and radiotherapy.",
+    "date": "2025-10-05",
+    "departmentHead": "Dr. Jürgen Krause",
+    "status": "Active"
+  },
+  {
+    "id": 7,
+    "departmentList": "Psychiatry",
+    "departmentName": "Mental Health",
+    "description": "Focuses on diagnosing, treating, and preventing mental illnesses.",
+    "date": "2025-10-18",
+    "departmentHead": "Dr. Stefan Meier",
+    "status": "Active"
+  }
+]
+
+}
+
+
+
+
+
+

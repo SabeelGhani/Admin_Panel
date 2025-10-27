@@ -1,0 +1,84 @@
+{
+  "appointments": [
+    {
+      "id": 1,
+      "patientName": "Black, Marvin",
+      "patientImage": "https://randomuser.me/api/portraits/men/32.jpg",
+      "doctorName": "Dr. Ben Friedrich",
+      "date": "2025-05-05",
+      "disease": "Hypertension",
+      "statusColor": "text-green-600",
+      "actions": { "edit": true, "delete": true }
+    },
+    {
+      "id": 2,
+      "patientName": "Nguyen, Shane",
+      "patientImage": "https://randomuser.me/api/portraits/men/45.jpg",
+      "doctorName": "Dr. Stefan Meier",
+      "date": "2025-05-05",
+      "disease": "Angina",
+      "statusColor": "text-orange-500",
+      "actions": { "edit": true, "delete": true }
+    },
+    {
+      "id": 3,
+      "patientName": "Miles, Esther",
+      "patientImage": "https://randomuser.me/api/portraits/women/64.jpg",
+      "doctorName": "Dr. Julia Kaiser",
+      "date": "2025-05-05",
+      "disease": "CVD",
+      "statusColor": "text-purple-500",
+      "actions": { "edit": true, "delete": true }
+    },
+    {
+      "id": 4,
+      "patientName": "Miles, Esther",
+      "patientImage": "https://randomuser.me/api/portraits/women/64.jpg",
+      "doctorName": "Dr. Jürgen Krause",
+      "date": "2025-05-05",
+      "disease": "Heart Failure",
+      "statusColor": "text-red-500",
+      "actions": { "edit": true, "delete": true }
+    },
+    {
+      "id": 5,
+      "patientName": "Cooper, Kristin",
+      "patientImage": "https://randomuser.me/api/portraits/women/40.jpg",
+      "doctorName": "Dr. Gisela von Schröder",
+      "date": "2025-05-05",
+      "disease": "Cholesterol",
+      "statusColor": "text-yellow-500",
+      "actions": { "edit": true, "delete": true }
+    },
+    {
+      "id": 6,
+      "patientName": "Black, Marvin",
+      "patientImage": "https://randomuser.me/api/portraits/men/32.jpg",
+      "doctorName": "Dr. Ernst Young",
+      "date": "2025-05-05",
+      "disease": "Depression",
+      "statusColor": "text-pink-600",
+      "actions": { "edit": true, "delete": true }
+    },
+    {
+      "id": 7,
+      "patientName": "Henry, Arthur",
+      "patientImage": "https://randomuser.me/api/portraits/men/41.jpg",
+      "doctorName": "Dr. Jonas Huber",
+      "date": "2025-05-05",
+      "disease": "Heart Failure",
+      "statusColor": "text-blue-600",
+      "actions": { "edit": true, "delete": true }
+    },
+    {
+      "id": 8,
+      "patientName": "Flores, Juanita",
+      "patientImage": "https://randomuser.me/api/portraits/women/50.jpg",
+      "doctorName": "Dr. Gisela von Schröder",
+      "date": "2025-05-05",
+      "disease": "Diabetes",
+      "statusColor": "text-red-400",
+      "actions": { "edit": true, "delete": true }
+    }
+  ]
+}
